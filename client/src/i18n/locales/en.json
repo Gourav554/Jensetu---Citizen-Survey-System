@@ -1,0 +1,387 @@
+{
+  "app": {
+    "name": "JanSetu",
+    "fullName": "JanSetu – Citizen Survey & Digital Census Management System"
+  },
+  "nav": {
+    "main": "Main menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "backHome": "Go to the home page",
+    "breadcrumbs": "Breadcrumbs",
+    "dashboard": "Dashboard",
+    "approvals": "Pending Approvals",
+    "users": "Team Management",
+    "profile": "Profile",
+    "households": "Households",
+    "citizens": "Citizens",
+    "expand": "Widen the menu",
+    "collapse": "Narrow the menu",
+    "skip": "Skip to content",
+    "citizensHouseholds": "Citizens & Households"
+  },
+  "theme": {
+    "useLight": "Use light theme",
+    "useDark": "Use dark theme",
+    "label": "Theme",
+    "system": "Same as device",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "home": {
+    "title": "Door-to-door census records, without the paper",
+    "intro": "JanSetu replaces paper survey forms with one shared record of every zone, ward, household and citizen.",
+    "roles": {
+      "ADMINISTRATOR": "Sets up zones and wards, assigns survey targets and verifies records.",
+      "USER": "Visits homes in assigned wards and records each household and its members."
+    },
+    "slipCaption": "The household form an officer completes at each door.",
+    "openDashboard": "Open dashboard"
+  },
+  "health": {
+    "label": "Service status",
+    "recheck": "Check again",
+    "checking": {
+      "title": "Checking the service",
+      "detail": "This takes a moment."
+    },
+    "ok": {
+      "title": "Service is running",
+      "detail": "The server and database are connected."
+    },
+    "degraded": {
+      "title": "Database is not connected",
+      "detail": "The server is running, but records are unavailable."
+    },
+    "offline": {
+      "title": "Cannot reach the server",
+      "detail": "Check your connection, then try again."
+    }
+  },
+  "household": {
+    "fields": {
+      "householdId": "Household ID",
+      "familyHeadName": "Family head name",
+      "houseNumber": "House number",
+      "locality": "Locality",
+      "numberOfPeople": "Number of people",
+      "surveyOfficer": "Survey officer",
+      "surveyDate": "Survey date"
+    }
+  },
+  "citizen": {
+    "fields": {
+      "citizenId": "Citizen ID",
+      "household": "Household",
+      "fullName": "Full name",
+      "dateOfBirth": "Date of birth",
+      "age": "Age",
+      "gender": "Gender",
+      "relationship": "Relationship to family head",
+      "maritalStatus": "Marital status",
+      "education": "Education",
+      "employmentCategory": "Employment category",
+      "occupation": "Occupation",
+      "residentialStatus": "Residential status",
+      "category": "Caste / category"
+    }
+  },
+  "errors": {
+    "pageNotFound": {
+      "title": "Page not found",
+      "detail": "The address may be mistyped, or the page may have moved."
+    },
+    "pageFailed": {
+      "title": "This page could not be shown",
+      "detail": "Reload the page. If it happens again, tell your administrator."
+    },
+    "VALIDATION_ERROR": "Some fields need correction.",
+    "BAD_REQUEST": "The request is not valid.",
+    "UNAUTHORIZED": "Sign in to continue.",
+    "FORBIDDEN": "You do not have permission to do this.",
+    "NOT_FOUND": "The requested item was not found.",
+    "CONFLICT": "A record with these details already exists.",
+    "PAYLOAD_TOO_LARGE": "The data sent is too large.",
+    "INTERNAL_ERROR": "Something went wrong on the server. Try again later.",
+    "NETWORK_ERROR": "Cannot reach the server. Check your connection.",
+    "UNEXPECTED_RESPONSE": "The server sent an unexpected reply. Try again later.",
+    "INVALID_CREDENTIALS": "The email or password is not correct.",
+    "SESSION_ENDED": "Your session has ended. Sign in again.",
+    "RATE_LIMITED": "Too many attempts. Wait a while, then try again.",
+    "ACCOUNT_PENDING": "Your registration is waiting for administrator approval.",
+    "ACCOUNT_REJECTED": "Your registration was not approved. Contact your administrator.",
+    "ACCOUNT_INACTIVE": "Your account has been deactivated. Contact your administrator.",
+    "STATUS_CONFLICT": "The account status has changed or does not allow this. Reload the page and try again.",
+    "DUPLICATE_HOUSEHOLD": "Another household is already recorded at this address.",
+    "STALE_RECORD": "Someone else changed this record. Reload the page and try again.",
+    "AREA_DELETED": "The ward of this household has been deleted, so it cannot be restored.",
+    "HOUSEHOLD_DELETED": "This person’s household is deleted. Restore the household first.",
+    "HEAD_EXISTS": "The household already has another family head.",
+    "SIMILAR_CITIZEN": "A similar person is already recorded."
+  },
+  "enums": {
+    "role": {
+      "ADMINISTRATOR": "Administrator",
+      "USER": "Survey officer"
+    },
+    "gender": {
+      "MALE": "Male",
+      "FEMALE": "Female",
+      "OTHER": "Other"
+    },
+    "relationship": {
+      "HEAD": "Family head",
+      "SPOUSE": "Spouse",
+      "SON": "Son",
+      "DAUGHTER": "Daughter",
+      "FATHER": "Father",
+      "MOTHER": "Mother",
+      "BROTHER": "Brother",
+      "SISTER": "Sister",
+      "SON_IN_LAW": "Son-in-law",
+      "DAUGHTER_IN_LAW": "Daughter-in-law",
+      "GRANDCHILD": "Grandchild",
+      "GRANDPARENT": "Grandparent",
+      "OTHER_RELATIVE": "Other relative",
+      "NON_RELATIVE": "Not related"
+    },
+    "education": {
+      "NOT_LITERATE": "Not literate",
+      "BELOW_PRIMARY": "Below primary",
+      "PRIMARY": "Primary (class 5)",
+      "MIDDLE": "Middle (class 8)",
+      "SECONDARY": "Secondary (class 10)",
+      "HIGHER_SECONDARY": "Higher secondary (class 12)",
+      "DIPLOMA": "Diploma",
+      "GRADUATE": "Graduate",
+      "POSTGRADUATE": "Postgraduate",
+      "DOCTORATE": "Doctorate"
+    },
+    "employmentCategory": {
+      "PRIVATE": "Private",
+      "BUSINESS": "Business",
+      "GOVERNMENT": "Government",
+      "UNEMPLOYED": "Unemployed",
+      "STUDENT": "Student",
+      "RETIRED": "Retired",
+      "OTHER": "Other / Not applicable"
+    },
+    "accountStatus": {
+      "PENDING": "Pending approval",
+      "ACTIVE": "Active",
+      "REJECTED": "Rejected",
+      "INACTIVE": "Inactive"
+    },
+    "category": {
+      "GENERAL": "General",
+      "OBC": "OBC",
+      "SC": "SC",
+      "ST": "ST",
+      "OTHER": "Other",
+      "NOT_DISCLOSED": "Prefer not to disclose"
+    }
+  },
+  "actions": {
+    "label": "Actions",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editNamed": "Edit {{name}}",
+    "deleteNamed": "Delete {{name}}",
+    "search": "Search",
+    "retry": "Try again",
+    "dismiss": "Dismiss",
+    "viewAll": "View all"
+  },
+  "form": {
+    "optional": "optional",
+    "working": "Please wait…",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "phoneHint": "10-digit Indian mobile number",
+    "choose": "Choose"
+  },
+  "states": {
+    "loading": "Loading",
+    "empty": "Nothing here yet.",
+    "noMatches": "Nothing matches your search.",
+    "results_one": "{{count}} result",
+    "results_other": "{{count}} results"
+  },
+  "pagination": {
+    "label": "Pages",
+    "summary": "Page {{page}} of {{pages}} ({{total}} in total)",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "auth": {
+    "signIn": {
+      "ADMINISTRATOR": "Administrator sign in",
+      "USER": "Survey officer sign in"
+    },
+    "signInButton": "Sign in",
+    "signOut": "Sign out",
+    "noAccount": "New survey officer?",
+    "haveAccount": "Already registered?",
+    "register": "Register",
+    "registerTitle": "Survey officer registration",
+    "registerDetail": "An administrator approves each account before its first sign in.",
+    "registerButton": "Register",
+    "registered": {
+      "title": "Registration received",
+      "detail": "An administrator will review your request. You can sign in once it is approved."
+    }
+  },
+  "user": {
+    "fields": {
+      "userId": "Account ID",
+      "fullName": "Full name",
+      "email": "Email",
+      "phone": "Phone number",
+      "password": "Password",
+      "confirmPassword": "Confirm password"
+    }
+  },
+  "profile": {
+    "details": "Your details",
+    "emailHint": "Your email identifies your account and cannot be changed.",
+    "saved": "Profile saved",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "passwordChanged": "Password changed. Other devices have been signed out."
+  },
+  "dashboard": {
+    "totalOfficers": "Total officers",
+    "pendingApprovals": "Pending approvals",
+    "activeOfficers": "Active officers",
+    "inactiveOfficers": "Inactive officers",
+    "officerWise": "Citizens recorded by each officer",
+    "noOfficers": "No officers yet.",
+    "householdsCount_one": "{{count}} household",
+    "householdsCount_other": "{{count}} households",
+    "education": "Education",
+    "retiredOther": "Retired / Other",
+    "empty": "No records yet.",
+    "citizens": "Total citizens",
+    "households": "Total households",
+    "employment": "Employment",
+    "welcome": "Welcome, {{name}}"
+  },
+  "approvals": {
+    "detail": "Approve people you recognise. They can sign in as soon as you approve them.",
+    "empty": "No registrations are waiting."
+  },
+  "users": {
+    "listDetail": "Open an officer to change their status or assigned areas.",
+    "searchHint": "Name, email, phone or account ID",
+    "contact": "Contact",
+    "registered": "Registered",
+    "status": "Status",
+    "allStatuses": "All statuses",
+    "reason": "Reason",
+    "change": "Change",
+    "actions": {
+      "APPROVE": {
+        "label": "Approve",
+        "title": "Approve {{name}}?",
+        "detail": "They can sign in straight away. You can then assign their areas.",
+        "done": "{{name}} approved"
+      },
+      "REJECT": {
+        "label": "Reject",
+        "title": "Reject {{name}}?",
+        "detail": "They will not be able to sign in. You can still approve them later.",
+        "done": "{{name}} rejected"
+      },
+      "ACTIVATE": {
+        "label": "Activate",
+        "title": "Activate {{name}}?",
+        "detail": "They can sign in again, with the same assigned areas.",
+        "done": "{{name}} activated"
+      },
+      "DEACTIVATE": {
+        "label": "Deactivate",
+        "title": "Deactivate {{name}}?",
+        "detail": "They are signed out at once and cannot sign in until you activate them.",
+        "done": "{{name}} deactivated"
+      }
+    }
+  },
+  "fieldErrors": {
+    "REQUIRED": "This field is required.",
+    "INVALID": "This value is not valid.",
+    "TOO_LONG": "This is too long.",
+    "INVALID_EMAIL": "Enter an email address such as name@example.com.",
+    "INVALID_PHONE": "Enter a 10-digit mobile number starting with 6, 7, 8 or 9.",
+    "WEAK_PASSWORD": "Use 12 or more characters with upper and lower case letters, a number and a symbol.",
+    "PASSWORD_MISMATCH": "The passwords do not match.",
+    "WRONG_PASSWORD": "This is not your current password.",
+    "SAME_PASSWORD": "Choose a password different from your current one.",
+    "IN_USE": "This is already in use.",
+    "UNKNOWN_FIELD": "This field is not accepted.",
+    "COUNT_MISMATCH": "This does not match the number of members recorded.",
+    "HEAD_REQUIRED": "Record the family head as a member.",
+    "MULTIPLE_HEADS": "Only one member can be the family head."
+  },
+  "surveys": {
+    "add": "Add Citizen",
+    "edit": "Edit household",
+    "details": "Household details",
+    "administratorDetail": "Every household survey.",
+    "officerDetail": "Households in your areas. You can change the surveys you recorded.",
+    "householdSearch": "Name, house number, locality or ID",
+    "onlyMine": "Only my surveys",
+    "empty": "No households match. Add one, or change the filters.",
+    "noName": "No name yet",
+    "people": "People",
+    "updatedAt": "Last change",
+    "any": "Any",
+    "ageHint": "Use this if the date of birth is not known.",
+    "officerHint": "Only active officers who cover this ward are listed.",
+    "peopleHint": "Must match the members recorded below before you submit.",
+    "save": "Save survey",
+    "saved": "{{id}} saved",
+    "members": "Members",
+    "memberNumber": "Member {{number}}",
+    "membersEntered_one": "{{count}} member recorded",
+    "membersEntered_other": "{{count}} members recorded",
+    "noMembers": "No members recorded yet.",
+    "addMember": "Add Another Citizen",
+    "memberAdded": "Member added",
+    "remove": "Remove",
+    "removeNamed": "Remove {{name}}",
+    "removeTitle": "Remove {{name}}?",
+    "removeDetail": "They move to the recycle bin when you save the survey.",
+    "deleteTitle": "Delete the household of {{name}}?",
+    "deleteDetail_one": "The household and its {{count}} member move to the recycle bin. An administrator can restore them.",
+    "deleteDetail_other": "The household and its {{count}} members move to the recycle bin. An administrator can restore them.",
+    "deleted": "{{id}} moved to the recycle bin",
+    "addDetail": "Record a household and the people living in it.",
+    "addCitizen": "Add Citizen",
+    "duplicateFound": "A household is already recorded at this house number and locality ({{name}}).",
+    "openExisting": "Open it to add members"
+  },
+  "citizens": {
+    "detail": "People recorded in household surveys. Add a person from their household.",
+    "searchHint": "Name, house number, locality or citizen ID",
+    "empty": "No citizens match these filters.",
+    "details": "Citizen details",
+    "personal": "Personal details",
+    "saved": "Citizen saved",
+    "deleted": "Citizen moved to the recycle bin",
+    "deleteTitle": "Delete {{name}}?",
+    "deleteDetail": "The record moves to the recycle bin and the number of people in the household goes down by one."
+  },
+  "filters": {
+    "clear": "Clear filters",
+    "surveyDate": "Survey date",
+    "ageMin": "Age from",
+    "ageMax": "Age to",
+    "sort": "Sort by"
+  }
+}

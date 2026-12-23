@@ -1,0 +1,32 @@
+# Render Blueprint for the API. The README explains each step. Nothing is deployed until somebody
+# connects this repository to a Render account.
+services:
+  - type: web
+    name: jansetu-api
+    runtime: node
+    region: singapore # choose the same area as the MongoDB Atlas cluster
+    plan: free # sleeps when idle; use a paid plan for real work
+    rootDir: server
+    buildCommand: npm ci --omit=dev && npm run db:indexes
+    startCommand: npm start
+    healthCheckPath: /api/v1/health
+    autoDeployTrigger: "off" # deploy only when somebody asks for it
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 8h
+      - key: BCRYPT_ROUNDS
+        value: "12"
+      # Safe only together with ORIGIN_SECRET: the first address is then always the one Vercel set.
+      - key: TRUST_PROXY
+        value: "10"
+      # Render asks for these; they are never stored in the repository.
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_ORIGINS
+        sync: false
+      - key: ORIGIN_SECRET
+        sync: false

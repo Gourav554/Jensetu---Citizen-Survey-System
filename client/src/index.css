@@ -1,0 +1,111 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Named for use, not colour, so components need no separate dark styles. */
+:root {
+  color-scheme: light;
+  --ground: #f4f6f9;
+  --surface: #ffffff;
+  --ink: #16202e;
+  --muted: #526075;
+  --line: #d3dae4;
+  --control: #7c899c; /* input borders need more contrast than dividers */
+  --brand: #14408a;
+  --on-brand: #ffffff;
+  --good: #1c6b45;
+  --bad: #a8321f;
+  --wait: #855700;
+  --accent: #e0982f; /* thin lines only, never behind or as text */
+  /* Chart series, always used in this order: neighbours stay distinct with colour blindness. */
+  --chart-1: #257de0;
+  --chart-2: #f47230;
+  --chart-3: #00b894;
+  --chart-4: #f2a600;
+  --chart-5: #ee7fac;
+  --chart-6: #008a17;
+  --chart-7: #6a4ce2;
+}
+
+/* Paper is white, so printing always uses the light colours. */
+@media not print {
+.dark {
+  color-scheme: dark;
+  --ground: #0f1622;
+  --surface: #172131;
+  --ink: #e8edf4;
+  --muted: #a1aec0;
+  --line: #2c3a4f;
+  --control: #71819a;
+  --brand: #93b8f5;
+  --on-brand: #0f1622;
+  --good: #7fd0a5;
+  --bad: #f2a08f;
+  --wait: #ecc06c;
+  --chart-1: #338ced;
+  --chart-2: #e76624;
+  --chart-3: #00a888;
+  --chart-4: #d28e05;
+  --chart-5: #e24d8b;
+  --chart-6: #0aac23;
+  --chart-7: #9887ef;
+}
+}
+
+/* The navy header, menu and footer. Everything inside takes these colours instead. */
+.shell {
+  color-scheme: dark;
+  --surface: #102a5c;
+  --ink: #ffffff;
+  --muted: #c3d0e8;
+  --line: #2c4781;
+  --control: #8fa5cf;
+  --brand: #d5e2ff;
+  --on-brand: #102a5c;
+  --bad: #ffb4a4;
+  background-color: var(--surface);
+  color: var(--ink);
+}
+.dark .shell {
+  --surface: #0c1a36;
+  --line: #24365c;
+  --on-brand: #0c1a36;
+}
+
+@theme inline {
+  --font-sans: 'Mukta', system-ui, sans-serif;
+  --color-ground: var(--ground);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-control: var(--control);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --color-wait: var(--wait);
+  --color-accent: var(--accent);
+  --color-chart-1: var(--chart-1);
+  --color-plate: #14408a; /* enamel blue: the same in both themes */
+}
+
+@layer base {
+  body {
+    @apply bg-ground text-ink min-h-dvh font-sans antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-brand outline-2 outline-offset-2;
+  }
+
+  @media print {
+    body {
+      @apply bg-white;
+    }
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
